@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Shafiq Manihar – Empowering Women to Rise & Shine ✨</title>
+    <title>Shafiq Manihar – Build Your Online Income</title>
 
     <!-- SEO -->
-    <meta name="description" content="Join 10K+ women earning ₹50K-₹1L monthly. Shafiq Manihar helps homemakers become online money makers. Start today!">
+    <meta name="description" content="Join 1000+ Students, Housewives and Job Professionals who have Successfully built their income online with Shafiq Manihar. Start today!">
     <meta property="og:image" content="https://i.ibb.co/Z6LGPrtJ/shafiq.png">
-    <meta name="theme-color" content="#4169E1">
+    <meta name="theme-color" content="#000000">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -38,188 +38,150 @@
 
     <style>
         :root {
-            --royal-blue: #4169E1;
-            --hot-pink: #FF1493;
-            --gold: #FFD700;
-            --soft-lilac: #F5F0FF;
-            --dark-navy: #1B1B3A;
-            --emerald: #50C878;
             --white: #FFFFFF;
-            --shadow: 0 6px 20px rgba(65, 105, 225, 0.12);
-            --shadow-hover: 0 10px 30px rgba(65, 105, 225, 0.18);
-            --glow: 0 0 25px rgba(255, 20, 147, 0.4);
-            --glow-intense: 0 0 40px rgba(255, 20, 147, 0.6);
+            --black: #000000;
+            --gold: #FFD700;
+            --gold-dark: #D4AF37;
+            --gray-light: #F5F5F5;
+            --gray-dark: #1A1A1A;
+            --shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 10px 30px rgba(0, 0, 0, 0.15);
+            --glow-gold: 0 0 25px rgba(255, 215, 0, 0.4);
+            --glow-intense: 0 0 40px rgba(255, 215, 0, 0.6);
         }
-        *{box-sizing:border-box;margin:0;padding:0}
-        body{font-family:'Inter',sans-serif;background:var(--soft-lilac);color:var(--dark-navy);line-height:1.6;overflow-x:hidden}
-        section{padding:50px 0;position:relative}
-        .hero-section{background:linear-gradient(135deg,var(--white),var(--soft-lilac));padding:70px 0 50px;overflow:hidden}
-        .badge-custom{background:linear-gradient(135deg,var(--royal-blue),var(--hot-pink));color:var(--white);padding:.6rem 1.5rem;border-radius:50px;font-weight:600;font-size:.875rem;display:inline-block;margin-bottom:1rem;box-shadow:var(--shadow);position:relative;overflow:hidden;border:none}
-        .gradient-text{background:linear-gradient(135deg,var(--dark-navy),var(--royal-blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:800}
-        .hero-text-compact{max-width:600px;margin:0 auto 1.5rem;font-size:1.125rem;line-height:1.4}
-        .about-img{width:100%;height:auto;max-height:500px;border-radius:15px;object-fit:contain;box-shadow:var(--shadow);border:6px solid var(--white);transition:all .4s ease;display:block}
-        .about-img:hover{transform:scale(1.02);box-shadow:var(--shadow-hover)}
-        .about-content{padding-left:.5rem}
-        .stat-card{background:var(--white);padding:1.25rem;border-radius:12px;box-shadow:var(--shadow);text-align:center;transition:all .3s ease;height:100%}
-        .stat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
-        .counter{font-size:2rem;font-weight:800;color:var(--royal-blue)}
-        .step-card{background:var(--white);border-radius:15px;padding:1.5rem;box-shadow:var(--shadow);transition:all .4s ease;height:100%}
-        .step-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover)}
-        .step-number{width:50px;height:50px;background:linear-gradient(135deg,var(--royal-blue),var(--hot-pink));color:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem;flex-shrink:0}
-        .accordion-item{border:none;border-radius:10px!important;margin-bottom:.75rem;box-shadow:var(--shadow)}
-        .accordion-button{background:var(--white);font-weight:600;padding:1rem}
-        .accordion-button:not(.collapsed){background:linear-gradient(135deg,var(--soft-lilac),var(--white));color:var(--dark-navy)}
-        .form-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);z-index:9999;opacity:0;visibility:hidden;transition:all .4s ease}
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--white);
+            color: var(--black);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        @keyframes pulseGlow {
+            0%,100%{box-shadow:0 0 20px rgba(255, 215, 0,.4);}
+            50%{box-shadow:0 0 40px rgba(255, 215, 0,.8);}
+        }
+        .glow-pulse { animation: pulseGlow 2.5s infinite; }
+
+        @keyframes shimmer {
+            0%{background-position:-200% 0;}100%{background-position:200% 0;}
+        }
+        .shine-effect{position:relative;overflow:hidden;}
+        .shine-effect::before{
+            content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;
+            background:linear-gradient(45deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);
+            background-size:200% 100%;animation:shimmer 3s infinite linear;transform:rotate(30deg);opacity:0;transition:opacity .3s;
+        }
+        .shine-effect:hover::before{opacity:1;}
+
+        .wa-btn{
+            background:linear-gradient(135deg,var(--gold),var(--gold-dark));
+            color:var(--black);
+            padding:.85rem 1.8rem;border-radius:50px;font-weight:800;border:none;
+            display:inline-flex;align-items:center;gap:.5rem;
+            box-shadow:0 8px 20px rgba(255, 215, 0, 0.3);
+            cursor:pointer;transition:all .3s;text-decoration:none;font-size:1rem;white-space:nowrap;
+            position:relative;overflow:hidden;
+        }
+        .wa-btn:hover{
+            transform:translateY(-3px) scale(1.03);
+            box-shadow:var(--glow-intense),0 15px 30px rgba(255, 215, 0, 0.4);
+            color: var(--black);
+        }
+        .wa-btn:active{transform:translateY(0) scale(.98);}
+
+        section{padding:50px 0;position:relative;}
+        .hero-section{
+            background: linear-gradient(135deg, var(--gray-light), var(--white));
+            padding:70px 0 50px;overflow:hidden;
+        }
+        .badge-custom{
+            background:linear-gradient(135deg,var(--black),var(--gray-dark));
+            color:var(--gold);padding:.6rem 1.5rem;border-radius:50px;font-weight:700;font-size:.875rem;
+            display:inline-block;margin-bottom:1rem;box-shadow:var(--shadow);border:2px solid var(--gold);
+        }
+        
+        .gradient-text{
+            background:linear-gradient(135deg,var(--black),var(--gray-dark));
+            -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+            font-weight:800;
+        }
+        
+        .hero-text-compact{max-width:700px;margin:0 auto 1.5rem;font-size:1.125rem;line-height:1.5;color:var(--gray-dark);}
+        .stat-card{
+            background: var(--white); padding:1.25rem;border-radius:12px;box-shadow:var(--shadow);
+            text-align:center;transition:all .3s;height:100%;border:2px solid var(--gold);
+        }
+        .stat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+        .counter{font-size:2rem;font-weight:800;color:var(--black);}
+
+        .hero-image-container {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            border: 4px solid var(--gold);
+            display: block;
+        }
+        .hero-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+        .hero-image-container:hover img {
+            transform: scale(1.02);
+        }
+
+        .mentor-image-container {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            border: 4px solid var(--gold);
+        }
+        .mentor-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .step-card{background: var(--white); border-radius:15px;padding:1.5rem;box-shadow:var(--shadow);transition:all .4s;height:100%;border:2px solid var(--gold);}
+        .step-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover);}
+        .step-number{width:50px;height:50px;background:linear-gradient(135deg,var(--black),var(--gray-dark));color:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem;flex-shrink:0;border:2px solid var(--gold);}
+
+        .accordion-item{border:none;border-radius:10px !important;margin-bottom:.75rem;box-shadow:var(--shadow);border:2px solid var(--gold);}
+        .accordion-button{background: var(--white); color:var(--black);font-weight:600;padding:1rem;}
+        .accordion-button:not(.collapsed){background:linear-gradient(135deg,var(--gray-light),var(--white));color:var(--black);}
+        .accordion-body{color:var(--gray-dark);}
+
+        .form-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);z-index:9999;opacity:0;visibility:hidden;transition:all .4s ease}
         .form-backdrop.show{opacity:1;visibility:visible}
         #formContainer{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(.9);z-index:10000;max-width:500px;width:90%;max-height:85vh;opacity:0;visibility:hidden;transition:all .4s ease}
         #formContainer.show{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1)}
-        .form-card{box-shadow:0 0 40px rgba(65,105,225,.3);border:2px solid rgba(65,105,225,.2)}
-        .form-control,.form-select{border:2px solid #E5E5E5;border-radius:8px;padding:.6rem .9rem;transition:all .3s ease}
-        .form-control:focus,.form-select:focus{border-color:var(--royal-blue);box-shadow:0 0 0 4px rgba(65,105,225,.15)}
-        .wa-btn{background:linear-gradient(135deg,var(--emerald),#40E0D0);color:var(--white);padding:.85rem 1.8rem;border-radius:50px;font-weight:700;border:none;display:inline-flex;align-items:center;gap:.5rem;box-shadow:0 8px 20px rgba(80,200,120,.3);cursor:pointer;transition:all .3s ease;text-decoration:none;font-size:1rem;white-space:nowrap;position:relative;overflow:hidden}
-        .wa-btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:var(--glow-intense),0 15px 30px rgba(80,200,120,.4)}
-        .wa-btn:active{transform:translateY(0) scale(.98)}
-        @keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
-        .animate-fade-in{animation:fadeInUp .6s ease-out forwards;opacity:0}
-        .animate-stagger{animation:fadeInUp .6s ease-out forwards;animation-delay:calc(var(--order)*.1s);opacity:0}
-        @media(max-width:768px){section{padding:40px 0}.hero-section{padding:50px 0 30px}.about-img{max-height:350px}h1.display-3{font-size:2rem}h2.display-5{font-size:1.5rem}.wa-btn{width:100%;justify-content:center}}
-        @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+        .form-card{box-shadow:0 0 40px rgba(255,215,0,.3);border:2px solid var(--gold);border-radius:15px;background:var(--white);}
+        .form-control,.form-select{border:2px solid var(--gray-light);border-radius:8px;padding:.6rem .9rem;transition:all .3s ease}
+        .form-control:focus,.form-select:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(255,215,0,.15)}
+
+        .section-title{color:var(--black);font-weight:800;}
+        .gold-text{color:var(--gold-dark);font-weight:700;}
+
+        @media(max-width:768px){
+            section{padding:40px 0;}
+            .hero-section{padding:50px 0 30px;}
+            .counter{font-size:1.6rem;}
+            .wa-btn{width:100%;justify-content:center;}
+            h1.display-3{font-size:1.8rem;}
+            h2.display-5{font-size:1.5rem;}
+        }
     </style>
 </head>
-<body>
+<body class="text-dark">
 
 <!-- FORM POPUP BACKDROP -->
 <div class="form-backdrop" id="formBackdrop"></div>
-
-<!-- HERO -->
-<section class="hero-section text-center">
-    <div class="container position-relative">
-        <div class="badge-custom animate-stagger mb-3" style="--order:1">🚺 Women Only Community</div>
-        <h1 class="display-3 fw-bold gradient-text mb-2 animate-stagger" style="--order:2">Join <span class="counter" data-target="10000" data-suffix="+">0</span> Women</h1>
-        <p class="hero-text-compact text-muted animate-stagger" style="--order:3">Rising Together • From Homemaker to Online Money Maker</p>
-    </div>
-</section>
-
-<!-- ABOUT -->
-<section class="py-5 bg-white">
-    <div class="container">
-        <div class="row g-4 align-items-center">
-            <div class="col-lg-6 animate-stagger" style="--order:1">
-                <img src="https://i.ibb.co/Z6LGPrtJ/shafiq.png" alt="Shafiq Manihar" class="about-img" loading="lazy">
-            </div>
-            <div class="col-lg-6 animate-stagger about-content" style="--order:2">
-                <div class="badge-custom mb-2">💫 Your Coach</div>
-                <h2 class="display-5 fw-bold mb-3">Hi, I'm Shafiq Manihar</h2>
-                <div class="mb-3">
-                    <p class="fs-5 d-flex align-items-center gap-3 mb-2">✅ Ek Entrepreneur</p>
-                    <p class="fs-5 d-flex align-items-center gap-3 mb-2">💻 Freelancer</p>
-                    <p class="fs-5 d-flex align-items-center gap-3">🎯 Online Money Maker Coach</p>
-                </div>
-                <div class="p-3 rounded-2 mb-3" style="background:linear-gradient(135deg,var(--soft-lilac),var(--white));border:2px solid transparent;background:linear-gradient(white,white) padding-box,linear-gradient(135deg,var(--royal-blue),var(--hot-pink)) border-box">
-                    <h3 class="h5 fw-bold mb-2">🎯 Mera Vision:</h3>
-                    <p class="fs-5 fw-semibold mb-0" style="color:var(--dark-navy)">"Empowering Females to Empower"</p>
-                </div>
-                <button class="wa-btn mb-4 open-any" data-source="About Section"><i data-lucide="message-circle" width="20"></i>Connect on WhatsApp</button>
-                <div class="row g-3">
-                    <div class="col-md-4"><div class="stat-card"><div class="counter" data-target="5" data-suffix="+">0</div><div class="text-muted small">Years Experience</div></div></div>
-                    <div class="col-md-4"><div class="stat-card"><div class="counter" data-target="2000" data-suffix="+">0</div><div class="text-muted small">Students Helped</div></div></div>
-                    <div class="col-md-4"><div class="stat-card"><div class="counter" data-target="100000" data-prefix="₹">0</div><div class="text-muted small">Monthly Earning</div></div></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- STEPS -->
-<section class="py-5 bg-white">
-    <div class="container">
-        <h2 class="text-center display-5 fw-bold mb-4">What Happens When You Join?</h2>
-        <div class="row g-3">
-            <div class="col-md-6 col-lg-3"><div class="step-card"><div class="d-flex align-items-start gap-3"><div class="step-number">1</div><div><h3 class="h5 fw-bold mb-2">Instant Connection</h3><p class="text-muted mb-0 small">Direct WhatsApp access to me</p></div></div></div></div>
-            <div class="col-md-6 col-lg-3"><div class="step-card"><div class="d-flex align-items-start gap-3"><div class="step-number">2</div><div><h3 class="h5 fw-bold mb-2">Complete Access</h3><p class="text-muted mb-0 small">Proven step-by-step training system</p></div></div></div></div>
-            <div class="col-md-6 col-lg-3"><div class="step-card"><div class="d-flex align-items-start gap-3"><div class="step-number">3</div><div><h3 class="h5 fw-bold mb-2">Daily Mentorship</h3><p class="text-muted mb-0 small">24/7 support & community access</p></div></div></div></div>
-            <div class="col-md-6 col-lg-3"><div class="step-card"><div class="d-flex align-items-start gap-3"><div class="step-number">4</div><div><h3 class="h5 fw-bold mb-2">Start Earning</h3><p class="text-muted mb-0 small">Begin from Week 1 confidently</p></div></div></div></div>
-        </div>
-        <div class="text-center mt-5"><button class="wa-btn open-any" data-source="Steps"><i data-lucide="message-circle" width="20"></i>Get Started Now</button></div>
-    </div>
-</section>
-
-<!-- STATS -->
-<section class="py-5" style="background:linear-gradient(135deg,var(--soft-lilac),var(--white))">
-    <div class="container">
-        <h2 class="text-center display-5 fw-bold mb-4">Know Your Coach</h2>
-        <div class="row g-3 align-items-center">
-            <div class="col-md-6">
-                <div class="d-flex align-items-center gap-3 p-3 rounded-2 mb-3 shadow-sm" style="background:linear-gradient(135deg,var(--soft-lilac),var(--white));border:2px solid transparent;background:linear-gradient(white,white) padding-box,linear-gradient(135deg,var(--royal-blue),var(--hot-pink)) border-box">
-                    <div class="text-white d-flex align-items-center justify-content-center rounded-circle" style="width:70px;height:70px;background:linear-gradient(135deg,var(--royal-blue),var(--hot-pink))">⭐</div>
-                    <div><h3 class="fw-bold mb-1 fs-2"><span class="counter" data-target="5" data-suffix="+">0</span></h3><p class="mb-0 text-muted fs-5">Years of Experience</p></div>
-                </div>
-                <div class="d-flex align-items-center gap-3 p-3 rounded-2 shadow-sm" style="background:linear-gradient(135deg,var(--white),var(--soft-lilac));border:2px solid transparent;background:linear-gradient(white,white) padding-box,linear-gradient(135deg,var(--hot-pink),var(--dark-navy)) border-box">
-                    <div class="text-white d-flex align-items-center justify-content-center rounded-circle" style="width:70px;height:70px;background:linear-gradient(135deg,var(--hot-pink),var(--dark-navy))">👥</div>
-                    <div><h3 class="fw-bold mb-1 fs-2"><span class="counter" data-target="1000" data-suffix="+">0</span></h3><p class="mb-0 text-muted fs-5">Entrepreneurs Reached</p></div>
-                </div>
-            </div>
-            <div class="col-md-6 text-center">
-                <div class="p-4 rounded-3 shadow-lg text-white" style="background:linear-gradient(135deg,var(--dark-navy),var(--royal-blue))">
-                    <h3 class="fw-bold fs-3 mb-2">🔥 Now it's YOUR time</h3>
-                    <div class="row text-center">
-                        <div class="col-6"><h4 class="fw-bold fs-2 mb-0">₹<span class="counter" data-target="1600000">0</span></h4><p class="small opacity-75 mb-0">Earned by Students</p></div>
-                        <div class="col-6"><h4 class="fw-bold fs-2 mb-0"><span class="counter" data-target="300" data-suffix="+">0</span></h4><p class="small opacity-75 mb-0">Earning ₹50K–₹1L</p></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- FAQ -->
-<section class="py-5 bg-white">
-    <div class="container">
-        <h2 class="text-center display-5 fw-bold mb-4">Frequently Asked Questions</h2>
-        <div class="row justify-content-center">
-            <div class="col-lg-10">
-                <div class="accordion" id="faqAccordion">
-                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">What kind of work will I be doing?</button></h2><div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body text-muted">Digital Demanding Skills: Like Website Design, Graphics Design, Editing, Monetization, Content Creation, and many more… 100% Legitimate</div></div></div>
-                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">Is this program legitimate & safe?</button></h2><div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-muted">Genuine training. 2000+ students earning consistently. Verify credentials.</div></div></div>
-                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">How much time daily?</button></h2><div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-muted">Just 1-2 hours daily. Flexible for everyone.</div></div></div>
-                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">When will I start earning?</button></h2><div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-muted">Within 1 month. Sustainable income in 1-2 months.</div></div></div>
-                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq5">Any prior experience needed?</button></h2><div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-muted">No experience needed! Step-by-step guidance provided.</div></div></div>
-                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq6">What support after joining?</button></h2><div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-muted">Daily mentorship, 24/7 WhatsApp, weekly calls & community.</div></div></div>
-                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq7">Any investment required?</button></h2><div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-muted">Nominal fee covers everything. No hidden costs.</div></div></div>
-                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq8">Can I do this alongside job/studies?</button></h2><div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-muted">Yes! Designed for busy people. Learn in free time.</div></div></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- FINAL CTA -->
-<section class="py-5 text-white" style="background:linear-gradient(135deg,var(--dark-navy),var(--royal-blue))">
-    <div class="container text-center">
-        <h2 class="display-4 fw-bold mb-3">Ready to Transform Your Life?</h2>
-        <p class="fs-5 mb-4">Join thousands of women on their journey to financial independence</p>
-        <div class="card border-0 p-4 p-md-5 mb-4" style="background:var(--white);color:var(--dark-navy)">
-            <h3 class="h4 fw-bold mb-3">📲 How to Start?</h3>
-            <p class="fs-5 mb-3">Bas mujhe WhatsApp par message karein:</p>
-            <div class="row g-2 mb-3">
-                <div class="col-md-4"><div class="p-3 rounded" style="background:var(--soft-lilac)"><strong>📝 Name:</strong> Full Name</div></div>
-                <div class="col-md-4"><div class="p-3 rounded" style="background:var(--soft-lilac)"><strong>🎂 Age:</strong> Your Age</div></div>
-                <div class="col-md-4"><div class="p-3 rounded" style="background:var(--soft-lilac)"><strong>💼 Profession:</strong> Current Status</div></div>
-            </div>
-            <p class="fs-6 fw-semibold mb-3">📌 Save My Number: <strong>+91 84606 24373</strong></p>
-            <button class="wa-btn open-any" data-source="Final CTA" style="background:white;color:var(--emerald)"><i data-lucide="message-circle" width="22"></i>Message on WhatsApp Now</button>
-        </div>
-        <div class="card border-0 p-3 mb-3" style="background:rgba(255,255,255,.15)">
-            <h4 class="h5 fw-bold mb-2">⏳ Within 24 hours:</h4>
-            <div class="row text-white">
-                <div class="col-md-6"><div class="d-flex align-items-center gap-2 justify-content-center">📋 Complete Details</div></div>
-                <div class="col-md-6"><div class="d-flex align-items-center gap-2 justify-content-center">🗺 Clear Roadmap</div></div>
-            </div>
-        </div>
-        <p class="fs-6 mb-2">🌟 Empower her with skills • 🌈 Support her with vision • 🚀 Dreams to direction</p>
-        <p class="fs-4 fw-bold mb-1">❤️ With Strength & Sincerity, Shafiq Manihar</p>
-    </div>
-</section>
 
 <!-- FORM POPUP -->
 <div id="formContainer">
@@ -227,82 +189,376 @@
         <div class="card-body p-4 position-relative">
             <button id="closeFormBtn" class="btn-close position-absolute top-0 end-0 m-3" aria-label="Close"></button>
             <div class="text-center mb-4">
-                <h2 class="h4 fw-bold mb-1">🚀 Start Your Journey</h2>
+                <h2 class="h4 fw-bold mb-1" style="color:var(--black);">🚀 Start Your Journey</h2>
                 <p class="text-muted small">Fill details to get started</p>
             </div>
             <form id="mainForm" novalidate>
                 <input type="hidden" id="sourceInfo" name="sourceInfo">
                 <div class="row g-2">
-                    <div class="col-12"><label class="form-label d-flex align-items-center gap-2"><i data-lucide="user" style="width:16px"></i> Full Name *</label><input id="inp_name" type="text" class="form-control" required placeholder="Your full name"></div>
-                    <div class="col-12"><label class="form-label d-flex align-items-center gap-2"><i data-lucide="phone" style="width:16px"></i> Phone *</label><input id="inp_phone" type="tel" class="form-control" required placeholder="10-digit number" maxlength="10"></div>
-                    <div class="col-6"><label class="form-label d-flex align-items-center gap-2"><i data-lucide="calendar" style="width:16px"></i> Age *</label><input id="inp_age" type="number" class="form-control" required placeholder="Age" min="15" max="65"></div>
-                    <div class="col-6"><label class="form-label d-flex align-items-center gap-2"><i data-lucide="users" style="width:16px"></i> Gender *</label><select id="inp_gender" class="form-select" required><option value="">Select</option><option value="female">Female</option><option value="male">Male</option><option value="other">Other</option></select></div>
-                    <div class="col-12"><label class="form-label d-flex align-items-center gap-2"><i data-lucide="briefcase" style="width:16px"></i> Profession *</label><select id="inp_profession" class="form-select" required><option value="">Select Profession</option><option>Student</option><option>Housewife</option><option>Working Professional</option><option>Other</option></select></div>
-                    <div class="col-12"><button type="submit" class="wa-btn w-100">📲 Send to WhatsApp</button></div>
+                    <div class="col-12">
+                        <label class="form-label d-flex align-items-center gap-2 fw-bold">
+                            <i data-lucide="user" style="width:16px"></i> Full Name *
+                        </label>
+                        <input id="inp_name" type="text" class="form-control" required placeholder="Your full name">
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label d-flex align-items-center gap-2 fw-bold">
+                            <i data-lucide="phone" style="width:16px"></i> Phone *
+                        </label>
+                        <input id="inp_phone" type="tel" class="form-control" required placeholder="10-digit number" maxlength="10">
+                    </div>
+                    <div class="col-6">
+                        <label class="form-label d-flex align-items-center gap-2 fw-bold">
+                            <i data-lucide="calendar" style="width:16px"></i> Age *
+                        </label>
+                        <input id="inp_age" type="number" class="form-control" required placeholder="Age" min="15" max="65">
+                    </div>
+                    <div class="col-6">
+                        <label class="form-label d-flex align-items-center gap-2 fw-bold">
+                            <i data-lucide="users" style="width:16px"></i> Gender *
+                        </label>
+                        <select id="inp_gender" class="form-select" required>
+                            <option value="">Select</option>
+                            <option value="female">Female</option>
+                            <option value="male">Male</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label d-flex align-items-center gap-2 fw-bold">
+                            <i data-lucide="briefcase" style="width:16px"></i> Profession *
+                        </label>
+                        <select id="inp_profession" class="form-select" required>
+                            <option value="">Select Profession</option>
+                            <option>Student</option>
+                            <option>Housewife</option>
+                            <option>Working Professional</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="col-12 mt-3">
+                        <button type="submit" class="wa-btn w-100" style="justify-content: center;">
+                            📲 Send to WhatsApp
+                        </button>
+                    </div>
                 </div>
             </form>
         </div>
     </div>
 </div>
 
+<!-- Hero Section -->
+<section class="hero-section text-center">
+    <div class="container">
+        <div class="badge-custom glow-pulse">🚀 Join The Revolution</div>
+        <h1 class="display-3 fw-bold gradient-text mb-3">
+            Join Over <span class="counter" data-target="1000" data-suffix="+">0</span> Students, Housewives & Job Professionals
+        </h1>
+        <p class="hero-text-compact">Who have Successfully built their income online with <span class="gold-text">Shafiq Manihar</span></p>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="py-5" style="background: var(--white);">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+                <a href="https://ibb.co/DDVzyFsb" target="_blank" class="hero-image-container shine-effect">
+                    <img src="https://i.ibb.co/Z6LGPrtJ/shafiq.png" alt="Shafiq Manihar - Build Your Online Income" onerror="this.src='https://via.placeholder.com/600x400/000000/FFD700?text=Shafiq+Manihar'">
+                </a>
+                <div class="text-center mt-4">
+                    <button class="wa-btn shine-effect glow-pulse open-form" data-source="Hero Section" style="font-size: 1.1rem; padding: 1rem 2.5rem;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Chat on WhatsApp
+                    </button>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="badge-custom mb-2">💫 Your Mentor</div>
+                <h2 class="display-5 fw-bold mb-3 section-title">Hi, I'm <span class="gold-text">Shafiq Manihar</span></h2>
+                
+                <div class="mentor-image-container shine-effect mb-4">
+                    <img src="https://i.ibb.co/Z6LGPrtJ/shafiq.png" alt="Shafiq Manihar - Your Mentor" class="mentor-image" onerror="this.src='https://via.placeholder.com/600x400/000000/FFD700?text=Shafiq+Manihar'">
+                </div>
+
+                <div class="p-3 rounded-3 mb-4" style="background: var(--gray-light); border:2px solid var(--gold);">
+                    <h3 class="h5 fw-bold mb-2" style="color:var(--black);">🎯 Mission:</h3>
+                    <p class="fs-5 fw-semibold mb-0">Build a Genuine Online Income From Home - No Experience Needed</p>
+                </div>
+
+                <p class="fs-6 text-muted mb-4">
+                    Are you a Student, Working Professional, or a Housewife looking to start a reliable online income Journey? 
+                    I help people like you create a legit and sustainable online income source — whether you want to work part-time or full-time from the comfort of your Home.
+                </p>
+
+                <div class="mb-4">
+                    <p class="fs-5 d-flex align-items-center gap-2 mb-2">✅ Real, skill-based opportunities</p>
+                    <p class="fs-5 d-flex align-items-center gap-2 mb-2">💻 Work from anywhere</p>
+                    <p class="fs-5 d-flex align-items-center gap-2">🌱 Sustainable Growth</p>
+                </div>
+
+                <button class="wa-btn mb-4 shine-effect open-form" data-source="About Section">
+                    📲 Connect on WhatsApp
+                </button>
+                
+                <div class="row g-3">
+                    <div class="col-md-4"><div class="stat-card shine-effect"><div class="counter" data-target="1000" data-suffix="+">0</div><p>Students Trained</p></div></div>
+                    <div class="col-md-4"><div class="stat-card shine-effect"><div class="counter" data-target="100" data-suffix="%">0</div><p>Practical Approach</p></div></div>
+                    <div class="col-md-4"><div class="stat-card shine-effect"><div class="counter" data-target="24" data-suffix="/7">0</div><p>Support Available</p></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Steps Section -->
+<section class="py-5" style="background: var(--white);">
+    <div class="container">
+        <h2 class="text-center display-5 fw-bold mb-4 section-title">What Happens When You Join?</h2>
+        <div class="row g-3">
+            <div class="col-md-6 col-lg-3">
+                <div class="step-card shine-effect">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="step-number">1</div>
+                        <div>
+                            <h3 class="h5 fw-bold mb-2" style="color:var(--black);">Instant Connection</h3>
+                            <p>Direct WhatsApp access to me</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="step-card shine-effect">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="step-number">2</div>
+                        <div>
+                            <h3 class="h5 fw-bold mb-2" style="color:var(--black);">Complete Access</h3>
+                            <p>Proven step-by-step training system</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="step-card shine-effect">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="step-number">3</div>
+                        <div>
+                            <h3 class="h5 fw-bold mb-2" style="color:var(--black);">Daily Mentorship</h3>
+                            <p>24/7 support & community access</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="step-card shine-effect">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="step-number">4</div>
+                        <div>
+                            <h3 class="h5 fw-bold mb-2" style="color:var(--black);">Start Earning</h3>
+                            <p>Begin from Week 1 confidently</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5">
+            <button class="wa-btn shine-effect open-form" data-source="Steps Section">📲 Get Started Now</button>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-5" style="background: linear-gradient(135deg,var(--gray-light),var(--white));">
+    <div class="container">
+        <h2 class="text-center display-5 fw-bold mb-4 section-title">Know Your Coach</h2>
+        <div class="row g-3 align-items-center">
+            <div class="col-md-6">
+                <div class="d-flex align-items-center gap-3 p-3 rounded-2 mb-3 shadow-sm" style="background:var(--white);border:2px solid var(--gold);">
+                    <div class="text-white d-flex align-items-center justify-content-center rounded-circle" style="width:70px;height:70px;background:linear-gradient(135deg,var(--black),var(--gray-dark));border:2px solid var(--gold);">⭐</div>
+                    <div>
+                        <h3 class="fw-bold mb-1 fs-2"><span class="counter" data-target="5" data-suffix="+">0</span></h3>
+                        <p>Years of Experience</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center gap-3 p-3 rounded-2 shadow-sm" style="background:var(--white);border:2px solid var(--gold);">
+                    <div class="text-white d-flex align-items-center justify-content-center rounded-circle" style="width:70px;height:70px;background:linear-gradient(135deg,var(--black),var(--gray-dark));border:2px solid var(--gold);">👥</div>
+                    <div>
+                        <h3 class="fw-bold mb-1 fs-2"><span class="counter" data-target="1000" data-suffix="+">0</span></h3>
+                        <p>Students Reached</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 text-center">
+                <div class="p-4 rounded-3 shadow-lg glow-pulse" style="background:var(--black);border:2px solid var(--gold);color:var(--gold);">
+                    <h3 class="fw-bold fs-3 mb-2">🔥 Now it's YOUR time</h3>
+                    <div class="row text-center">
+                        <div class="col-6">
+                            <h4 class="fw-bold fs-2 mb-0">₹<span class="counter" data-target="500000" data-suffix="+">0</span></h4>
+                            <p class="small opacity-75 mb-0">Earned by Students</p>
+                        </div>
+                        <div class="col-6">
+                            <h4 class="fw-bold fs-2 mb-0"><span class="counter" data-target="100" data-suffix="+">0</span></h4>
+                            <p class="small opacity-75 mb-0">Active Earners</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-5" style="background: var(--white);">
+    <div class="container">
+        <h2 class="text-center display-5 fw-bold mb-4 section-title">Frequently Asked Questions</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">What kind of work will I be doing?</button></h2><div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Digital skills: Social Media Management, Content Creation, Affiliate Marketing, Website Design, Graphics Design, and more. 100% legitimate and skill-based.</div></div></div>
+                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">Is this program legitimate & safe?</button></h2><div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Absolutely. We focus on real skills that are in high demand. 1000+ students are already earning through our system.</div></div></div>
+                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">How much time daily?</button></h2><div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Just 1-2 hours daily. Flexible for students, job holders, and housewives.</div></div></div>
+                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">When will I start earning?</button></h2><div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Most students start seeing results within the first month, depending on consistency.</div></div></div>
+                    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq5">Any prior experience needed?</button></h2><div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">No experience needed! We start from zero and guide you step-by-step.</div></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section class="py-5 text-white" style="background: var(--black); border-top: 3px solid var(--gold);">
+    <div class="container text-center">
+        <h2 class="display-4 fw-bold mb-3" style="color:var(--gold);">Ready to Transform Your Life?</h2>
+        <p class="fs-5 mb-4">Join thousands on their journey to financial independence</p>
+        <div class="card border-0 p-4 p-md-5 mb-4" style="background:var(--white);color:var(--black);border:2px solid var(--gold);">
+            <h3 class="h4 fw-bold mb-3" style="color:var(--black);">📲 How to Start?</h3>
+            <p class="fs-5 mb-3">Simply message me on WhatsApp:</p>
+            <div class="row g-2 mb-3">
+                <div class="col-md-4"><div class="p-3 rounded" style="background:var(--gray-light);border:1px solid var(--gold);"><strong>📝 Name:</strong> Full Name</div></div>
+                <div class="col-md-4"><div class="p-3 rounded" style="background:var(--gray-light);border:1px solid var(--gold);"><strong>🎂 Age:</strong> Your Age</div></div>
+                <div class="col-md-4"><div class="p-3 rounded" style="background:var(--gray-light);border:1px solid var(--gold);"><strong>💼 Profession:</strong> Current Status</div></div>
+            </div>
+            <p class="fs-6 fw-semibold mb-3" style="color:var(--black);">📌 Save My Number: <span class="gold-text">+91 84606 24373</span></p>
+            <button class="wa-btn glow-pulse open-form" data-source="Final CTA" style="justify-content: center;">
+                📲 Message on WhatsApp Now
+            </button>
+        </div>
+        <div class="card border-0 p-3 mb-3" style="background:rgba(255,215,0,.1);border:1px solid var(--gold);">
+            <h4 class="h5 fw-bold mb-2" style="color:var(--gold);">⏳ Within 24 hours:</h4>
+            <div class="row text-white">
+                <div class="col-md-6"><div class="d-flex align-items-center gap-2 justify-content-center">📋 Complete Details</div></div>
+                <div class="col-md-6"><div class="d-flex align-items-center gap-2 justify-content-center">🗺 Clear Roadmap</div></div>
+            </div>
+        </div>
+        <p class="fs-6 mb-2 mt-3">🌟 Empower with skills • 🌈 Support every vision • 🚀 Dreams to direction</p>
+        <p class="fs-4 fw-bold mb-1" style="color:var(--gold);">❤️ With Strength & Sincerity, Shafiq Manihar</p>
+    </div>
+</section>
+
 <!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
 <script>
-lucide.createIcons();
-// counter animate
-document.querySelectorAll('.counter').forEach(el=>{
-    const update=()=>{const t=+el.getAttribute('data-target'),s=+(el.textContent.replace(/\D/g,'')||0),i=Math.max(1,Math.floor(t/50));s<t?(el.textContent=(s+i).toLocaleString()+ (el.getAttribute('data-suffix')||''),setTimeout(update,30)):(el.textContent=(el.getAttribute('data-prefix')||'')+t.toLocaleString()+(el.getAttribute('data-suffix')||''))};
-    const io=new IntersectionObserver(e=>e[0].isIntersecting&&(io.disconnect(),update()),{threshold:.3});
-    io.observe(el);
-});
+    lucide.createIcons();
 
-// FORM POPUP + GOOGLE SHEET + WHATSAPP
-const formBackdrop=document.getElementById('formBackdrop');
-const formContainer=document.getElementById('formContainer');
-const mainForm=document.getElementById('mainForm');
-const sourceInfo=document.getElementById('sourceInfo');
-const closeFormBtn=document.getElementById('closeFormBtn');
-const SCRIPT_URL="https://script.google.com/macros/s/AKfycbz7AzrRifWLSZe2LSf2ZqxRfPiDPUXe-7r4ORu7P_UFtOsh5rmqGBKGP_dwFMbiWqhjPw/exec";
-const WA_NUMBER_INT="918460624373";
+    // Counter animation
+    const counters=document.querySelectorAll('.counter');
+    const counterObserver=new IntersectionObserver((entries)=>{
+        entries.forEach(entry=>{
+            if(entry.isIntersecting&&!entry.target.classList.contains('counted')){
+                entry.target.classList.add('counted');
+                const target=+entry.target.getAttribute('data-target');
+                const prefix=entry.target.getAttribute('data-prefix')||'';
+                const suffix=entry.target.getAttribute('data-suffix')||'';
+                let current=0;
+                const increment=Math.max(1,Math.floor(target/50));
+                const timer=setInterval(()=>{
+                    current+=increment;
+                    if(current>=target){current=target;clearInterval(timer);}
+                    entry.target.textContent=prefix+current.toLocaleString()+suffix;
+                },30);
+            }
+        });
+    },{threshold:0.3});
+    counters.forEach(c=>counterObserver.observe(c));
 
-function openForm(source='site'){
-    sourceInfo.value=source;
-    formBackdrop.classList.add('show');
-    formContainer.classList.add('show');
-    document.body.style.overflow='hidden';
-}
-function closeForm(){
-    formBackdrop.classList.remove('show');
-    formContainer.classList.remove('show');
-    document.body.style.overflow='';
-    setTimeout(()=>mainForm.reset(),300);
-}
-formBackdrop.addEventListener('click',closeForm);
-closeFormBtn.addEventListener('click',closeForm);
-document.addEventListener('click',e=>{
-    const t=e.target.closest('.open-any');
-    if(t&&!t.closest('#formContainer')){e.preventDefault();openForm(t.getAttribute('data-source')||'Website')}
-});
-mainForm.addEventListener('submit',e=>{
-    e.preventDefault();
-    const name=document.getElementById('inp_name').value.trim();
-    const phone=document.getElementById('inp_phone').value.replace(/\D/g,'');
-    const age=document.getElementById('inp_age').value;
-    const gender=document.getElementById('inp_gender').value;
-    const profession=document.getElementById('inp_profession').value;
-    if(!name||phone.length<6||!age||!gender||!profession){alert('Please fill all fields correctly.');return}
-    // send to sheet
-    const fd=new FormData();
-    fd.append('name',name);fd.append('phone',phone);fd.append('age',age);fd.append('gender',gender);fd.append('profession',profession);fd.append('source',sourceInfo.value||'Website');fd.append('timestamp',new Date().toISOString());
-    fetch(SCRIPT_URL,{method:'POST',body:fd,mode:'no-cors'}).catch(()=>{});
-    // whatsapp
-    const msg=encodeURIComponent(`Hello Ma'am,\n\nI am interested in your program. Here are my details:\n\nName: ${name}\nPhone: ${phone}\nAge: ${age}\nGender: ${gender}\nProfession: ${profession}\n\nPlease share next steps. Thank you!`);
-    if(typeof fbq!=='undefined'){fbq('track','Contact');fbq('track','Lead',{content_name:'WhatsApp Form Submission',content_category:'Lead Generation',content_source:sourceInfo.value})}
-    window.open(`https://wa.me/${WA_NUMBER_INT}?text=${msg}`,'_blank');
-    closeForm();
-});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeForm()});
+    // FORM POPUP LOGIC
+    const formBackdrop = document.getElementById('formBackdrop');
+    const formContainer = document.getElementById('formContainer');
+    const mainForm = document.getElementById('mainForm');
+    const sourceInfo = document.getElementById('sourceInfo');
+    const closeFormBtn = document.getElementById('closeFormBtn');
+    
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz7AzrRifWLSZe2LSf2ZqxRfPiDPUXe-7r4ORu7P_UFtOsh5rmqGBKGP_dwFMbiWqhjPw/exec";
+    const WA_NUMBER_INT = "918460624373";
+
+    function openForm(source = 'site'){
+        sourceInfo.value = source;
+        formBackdrop.classList.add('show');
+        formContainer.classList.add('show');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeForm(){
+        formBackdrop.classList.remove('show');
+        formContainer.classList.remove('show');
+        document.body.style.overflow = '';
+        setTimeout(() => mainForm.reset(), 300);
+    }
+
+    formBackdrop.addEventListener('click', closeForm);
+    closeFormBtn.addEventListener('click', closeForm);
+
+    document.querySelectorAll('.open-form').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            openForm(btn.getAttribute('data-source') || 'Website');
+        });
+    });
+
+    // Form submission
+    mainForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        const name = document.getElementById('inp_name').value.trim();
+        const phone = document.getElementById('inp_phone').value.replace(/\D/g,'');
+        const age = document.getElementById('inp_age').value;
+        const gender = document.getElementById('inp_gender').value;
+        const profession = document.getElementById('inp_profession').value;
+
+        if (!name || phone.length < 6 || !age || !gender || !profession) {
+            alert('Please fill all fields correctly.');
+            return;
+        }
+
+        if (typeof fbq !== 'undefined') {
+            fbq('track', 'Contact');
+        }
+
+        const fd = new FormData();
+        fd.append('name', name);
+        fd.append('phone', phone);
+        fd.append('age', age);
+        fd.append('gender', gender);
+        fd.append('profession', profession);
+        fd.append('source', sourceInfo.value || 'Website');
+        fd.append('timestamp', new Date().toISOString());
+
+        fetch(SCRIPT_URL, {
+            method: 'POST',
+            body: fd,
+            mode: 'no-cors'
+        }).catch(() => {});
+
+        const msg = encodeURIComponent(`Hello Sir,\n\nI am interested in your program. Here are my details:\n\nName: ${name}\nPhone: ${phone}\nAge: ${age}\nGender: ${gender}\nProfession: ${profession}\n\nPlease share next steps. Thank you!`);
+        
+        window.open(`https://wa.me/${WA_NUMBER_INT}?text=${msg}`, '_blank');
+        
+        closeForm();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeForm();
+    });
 </script>
 </body>
 </html>
